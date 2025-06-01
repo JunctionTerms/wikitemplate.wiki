@@ -46,9 +46,9 @@
       "use_stop_protection": true
     },
     "stoploss": {
-      "stoploss": -0.067
+      "stoploss": -0.35
     }
   },
   "ft_stratparam_v": 1,
-  "export_time": "2025-05-09 02:48:18.565728+00:00"
+  "export_time": "2025-06-01 19:29:03.077628+00:00"
 }
