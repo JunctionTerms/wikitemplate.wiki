@@ -1,4 +1,6 @@
-#!/bin/bash
+##!/bin/bash
+
+#cat $ARTIFACT
 
 # Run IREE and capture ALL output
 RAW_OUTPUT=$(iree-run-module \
@@ -20,6 +22,4 @@ curl -s -X POST \
   -H "Authorization: Bearer ${BEARER}" \
   -H "Content-Type: application/json" \
   https://us-central1-feedmapping.cloudfunctions.net/function \
-  --data @${ARTIFACT} | jq '.' > $OUTPUT
-
-cat $OUTPUT
+  --data @${ARTIFACT} | jq '.'
